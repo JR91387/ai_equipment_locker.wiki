@@ -1,8 +1,12 @@
 **Equipment Locker**
 - [Home](Home)
+- [A tour of the screens](Tour)
 - [Getting started](Getting-Started)
 - [What it catalogs](What-It-Catalogs)
 - [Use with an LLM](Use-with-an-LLM)
 - [Privacy and safety](Privacy-and-Safety)
 - [Platforms](Platforms)
+- [Run on a schedule](Run-On-A-Schedule)
+- [View from another machine](View-From-Another-Machine)
+- [Brand and colours](Brand-and-Colours)
 - [FAQ](FAQ)

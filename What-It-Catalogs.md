@@ -21,3 +21,5 @@ for every path, is in [PLACES.md](https://github.com/JR91387/ai_equipment_locker
 | Third-party code | found and tagged, so it can be grouped away from your own work |
 
 When something disappears it is marked gone, never deleted, so the history stays.
+
+![One tool: skills, agents, MCP servers, then its folders and files](images/tool.png)
